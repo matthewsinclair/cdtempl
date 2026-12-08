@@ -20,3 +20,11 @@ commands:
         # devbin's catalogue line is `bats tests`. This suite is one file under
         # test/, run exactly as CI runs it (.github/workflows/ci.yml).
         run: bats --print-output-on-failure test/cdtempl.bats
+
+# The CI workflow and its GitHub repository, for bin/devbin ci and ci-state
+# (devbin#I811bd27). `bin/devbin ci --ref <ref>` starts the workflow by
+# workflow_dispatch. release is not enabled here, so no cut reads this block.
+release:
+  repo: matthewsinclair/cdtempl
+  ci:
+    workflow: ci.yml
